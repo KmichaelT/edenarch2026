@@ -1,0 +1,116 @@
+[
+    {
+        "id": 1,
+        "slug": "bridal-showroom",
+        "title": "Bridal Showroom",
+        "client": "Ms Nardos",
+        "date": "January 2023",
+        "category": "Interior Design",
+        "location": "Addis Ababa, Ethiopia",
+        "description": "This interior design project was completed for Ms Nardos, creating an elegant and functional bridal showroom. Using Revit, CAD, and Lumion, I designed a space that showcases wedding gowns and accessories in a beautiful, inviting atmosphere that enhances the customer experience.",
+        "img": "/assets/portfolio/bridal_shop/bridal(2).jpg",
+        "images": [
+            "/assets/portfolio/bridal_shop/bridal(2).jpg",
+            "/assets/portfolio/bridal_shop/bridal(3).jpg",
+            "/assets/portfolio/bridal_shop/bridal(4).jpg",
+            "/assets/portfolio/bridal_shop/bridal5.jpg",
+            "/assets/portfolio/bridal_shop/bridal(6).jpg",
+            "/assets/portfolio/bridal_shop/bridal(7).jpg"
+        ]
+    },
+    {
+        "id": 2,
+        "slug": "residential",
+        "title": "Residential Design",
+        "client": "Mr Wonde",
+        "date": "November 2022",
+        "category": "Architecture",
+        "location": "Addis Ababa, Ethiopia",
+        "description": "This is one of my latest architectural design projects - a residential building for Mr. Wonde. As the sole designer, I had the opportunity to use my skills in Revit, CAD, and Lumion to create a stunning and functional home. The project took three weeks from start to finish, and involved every aspect of design from initial sketches to final 3D renderings.",
+        "img": "/assets/portfolio/3D Render/1.jpg",
+        "images": [
+            "/assets/portfolio/3D Render/1.jpg",
+            "/assets/portfolio/3D Render/2.jpg",
+            "/assets/portfolio/3D Render/3.jpg",
+            "/assets/portfolio/3D Render/4.jpg",
+            "/assets/portfolio/3D Render/5.jpg",
+            "/assets/portfolio/3D Render/7.jpg"
+        ]
+    },
+    {
+        "id": 3,
+        "slug": "guest-house",
+        "title": "Guest House",
+        "client": "Mr Wonde",
+        "date": "November 2022",
+        "category": "Architecture",
+        "location": "Addis Ababa, Ethiopia",
+        "description": "A guest house architectural design project for Mr Wonde. The design creates a welcoming space for visitors with comfortable accommodations and modern amenities. Using Revit, CAD, and Lumion, I produced detailed floor plans and photorealistic 3D renderings that bring the vision to life.",
+        "img": "/assets/portfolio/Guest house/guesthouse (1).jpg",
+        "images": [
+            "/assets/portfolio/Guest house/guesthouse (1).jpg",
+            "/assets/portfolio/Guest house/guesthouse (2).jpg",
+            "/assets/portfolio/Guest house/guesthouse (3).jpg",
+            "/assets/portfolio/Guest house/guesthouse (4).jpg",
+            "/assets/portfolio/Guest house/guesthouse (5).jpg",
+            "/assets/portfolio/Guest house/guesthouse (6).jpg"
+        ]
+    },
+    {
+        "id": 4,
+        "slug": "cafeteria",
+        "title": "Cafeteria Design",
+        "client": "Mr Wonde",
+        "date": "November 2022",
+        "category": "Interior Design",
+        "location": "Addis Ababa, Ethiopia",
+        "description": "A commercial cafeteria interior design project that transforms the dining experience. The design focuses on creating an inviting atmosphere with efficient layout for food service operations. Special attention was given to lighting, seating arrangements, and flow of customer traffic.",
+        "img": "/assets/portfolio/cafe/cafe (1).jpg",
+        "images": [
+            "/assets/portfolio/cafe/cafe (1).jpg",
+            "/assets/portfolio/cafe/cafe (2).jpg",
+            "/assets/portfolio/cafe/cafe (3).jpg",
+            "/assets/portfolio/cafe/cafe (4).jpg",
+            "/assets/portfolio/cafe/cafe (5).jpg",
+            "/assets/portfolio/cafe/cafe (6).jpg"
+        ]
+    },
+    {
+        "id": 5,
+        "slug": "apartment",
+        "title": "Apartment Building",
+        "client": "Eight-A Apartments",
+        "date": "February 2020",
+        "category": "Architecture",
+        "location": "Addis Ababa, Ethiopia",
+        "description": "A multi-unit apartment building design for Eight-A Apartments. This architectural project demonstrates my ability to create functional living spaces that maximize comfort while maintaining aesthetic appeal. The design includes detailed floor plans for each unit and common areas.",
+        "img": "/assets/portfolio/apartment/apartment (1).jpg",
+        "images": [
+            "/assets/portfolio/apartment/apartment (1).jpg",
+            "/assets/portfolio/apartment/apartment (2).jpg",
+            "/assets/portfolio/apartment/apartment (3).jpg",
+            "/assets/portfolio/apartment/apartment (4).jpg",
+            "/assets/portfolio/apartment/apartment (5).jpg",
+            "/assets/portfolio/apartment/apartment (6).jpg"
+        ]
+    },
+    {
+        "id": 6,
+        "slug": "split-level-home",
+        "title": "Split-Level Home",
+        "client": "Mr Wonde",
+        "date": "November 2022",
+        "category": "Architecture",
+        "location": "Addis Ababa, Ethiopia",
+        "description": "A split-level residential home design featuring innovative floor plans and modern architectural elements. This unique design creates distinct living zones while maintaining an open, connected feel throughout the home. The result is a beautiful, modern space that perfectly suits the client's needs.",
+        "img": "/assets/portfolio/Resident/11.jpg",
+        "images": [
+            "/assets/portfolio/Resident/11.jpg",
+            "/assets/portfolio/Resident/21.jpg",
+            "/assets/portfolio/Resident/13.jpg",
+            "/assets/portfolio/Resident/19.jpg",
+            "/assets/portfolio/Resident/25.jpg",
+            "/assets/portfolio/Resident/17.jpg"
+        ]
+    }
+]

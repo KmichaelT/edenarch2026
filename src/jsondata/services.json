@@ -1,0 +1,38 @@
+[
+    {
+        "id": 1,
+        "icon": "flaticon-architecture",
+        "title": "Design and Planning",
+        "description": "Designing and planning buildings and other physical structures, including parks, urban landscapes, and public spaces."
+    },
+    {
+        "id": 2,
+        "icon": "flaticon-sketch",
+        "title": "Interior Design",
+        "description": "Designing the interiors of buildings, including the selection of materials, furnishings, and finishes."
+    },
+    {
+        "id": 3,
+        "icon": "flaticon-blueprint",
+        "title": "Landscape Design",
+        "description": "Designing the outdoor areas surrounding a building or structure, including gardens, parks, and other green spaces."
+    },
+    {
+        "id": 4,
+        "icon": "flaticon-floor-plan",
+        "title": "Building Information Modeling",
+        "description": "Creating detailed 3D models of buildings and structures for more efficient collaboration between architects and teams."
+    },
+    {
+        "id": 5,
+        "icon": "flaticon-city-hall",
+        "title": "Renovation and Adaptive Reuse",
+        "description": "Renovating and repurposing existing buildings and structures, including historic buildings, to meet modern standards."
+    },
+    {
+        "id": 6,
+        "icon": "flaticon-medieval-house",
+        "title": "Consulting Services",
+        "description": "Advising clients on best design practices, including energy-efficient systems, and environmentally friendly materials."
+    }
+]

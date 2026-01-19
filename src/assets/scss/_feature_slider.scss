@@ -1,0 +1,142 @@
+/* 29. Feature Slider CSS  */
+
+// Feature Slider # 02
+@use "./variables" as *;
+.feature_item {
+  display: flex;
+  align-items: center;
+  height: 100px;
+  gap: 80px;
+
+  @media #{$xs} {
+    height: 60px;
+  }
+
+  h2 {
+    text-transform: uppercase;
+    font-size: 60px;
+    font-weight: 400;
+    margin-right: 30px;
+    letter-spacing: -1px;
+    @media #{$xs} {
+      font-size: 30px;
+      letter-spacing: 0;
+    }
+
+    &.stroke {
+      -webkit-text-stroke: 0.8px #666;
+      -webkit-text-fill-color: #fff;
+    }
+  }
+
+  img {
+    width: 50px;
+    display: inline-block;
+    margin-right: 30px;
+    margin-top: -10px;
+  }
+}
+
+// Animation
+
+.feature_item {
+  animation: architon-scroller 20s linear infinite;
+  will-change: transform;
+  white-space: nowrap;
+}
+
+@keyframes architon-scroller {
+  0% {
+    transform: translate(0, 0);
+  }
+
+  100% {
+    transform: translate(-100%, 0);
+  }
+}
+
+@keyframes architon-scroller-reverse {
+  0% {
+    transform: translate(0, 0);
+  }
+
+  100% {
+    transform: translate(100%, 0);
+  }
+}
+
+// Feature Slider # 01
+
+.feature_wrap {
+  position: relative;
+  z-index: 1;
+
+  &:after {
+    position: absolute;
+    content: "";
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: #171717;
+    opacity: 0.2;
+  }
+}
+
+.feature_item_one {
+  display: flex;
+  align-items: center;
+  height: 400px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  @media #{$md} {
+    height: 300px;
+  }
+  @media #{$xs} {
+    height: 200px;
+  }
+  .feature_item_one {
+    color: #fff;
+    font-size: 90px;
+    font-weight: 500;
+    text-transform: uppercase;
+    margin-right: 60px;
+    color: transparent;
+    -webkit-text-stroke: 0.8px #fffbfb;
+    -webkit-text-stroke-width: 1px;
+    letter-spacing: -2px;
+    @media #{$md} {
+      font-size: 80px;
+    }
+    @media #{$xs} {
+      font-size: 50px;
+    }
+  }
+}
+.feature_scroller {
+  overflow: hidden;
+  width: 100%;
+}
+
+.scroller_track {
+  display: flex;
+  animation: scroll 8s linear infinite;
+}
+
+.feature_item_one {
+  flex: 0 0 auto;
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.slick-list {
+  z-index: 1;
+}

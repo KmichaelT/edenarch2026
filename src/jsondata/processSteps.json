@@ -1,0 +1,26 @@
+[
+    {
+        "id": 1,
+        "number": "01",
+        "title": "Discover Needs",
+        "description": "I delve deep into understanding your vision, space requirements, and objectives, unraveling the insights that will shape our design journey together."
+    },
+    {
+        "id": 2,
+        "number": "02",
+        "title": "Design Spaces",
+        "description": "Armed with insights, I bring concepts to life using SketchUp, AutoCAD, and Photoshop, seamlessly blending aesthetics and functionality for stunning spaces."
+    },
+    {
+        "id": 3,
+        "number": "03",
+        "title": "Refine Feedback",
+        "description": "I iterate tirelessly, refining designs based on your feedback, ensuring every detail aligns perfectly with your vision and practical requirements."
+    },
+    {
+        "id": 4,
+        "number": "04",
+        "title": "Deliver Project",
+        "description": "The culmination of our collaborative efforts results in the delivery of a polished, functional space that not only meets but exceeds your expectations."
+    }
+]
